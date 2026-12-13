@@ -1,0 +1,98 @@
+[gd_scene load_steps=14 format=3 uid="uid://bautqqoyunbqr"]
+
+[ext_resource type="Texture2D" uid="uid://bv6cyu0ookwhj" path="res://Naulit/Sprites/Soul-Sheet.png" id="1_jejay"]
+[ext_resource type="Script" uid="uid://c2ep1usfu04an" path="res://Naulit/soul.gd" id="2_3rdvc"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3rdvc"]
+atlas = ExtResource("1_jejay")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ovcg8"]
+atlas = ExtResource("1_jejay")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_llelq"]
+atlas = ExtResource("1_jejay")
+region = Rect2(192, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gd1ck"]
+atlas = ExtResource("1_jejay")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rugjy"]
+atlas = ExtResource("1_jejay")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n1xqn"]
+atlas = ExtResource("1_jejay")
+region = Rect2(64, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4wuss"]
+atlas = ExtResource("1_jejay")
+region = Rect2(96, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8n13x"]
+atlas = ExtResource("1_jejay")
+region = Rect2(128, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3nd68"]
+atlas = ExtResource("1_jejay")
+region = Rect2(160, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k7dd5"]
+atlas = ExtResource("1_jejay")
+region = Rect2(192, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rugjy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3rdvc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ovcg8")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_llelq")
+}],
+"loop": true,
+"name": &"Start",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gd1ck")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rugjy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n1xqn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4wuss")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8n13x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3nd68")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k7dd5")
+}],
+"loop": false,
+"name": &"Swirl",
+"speed": 7.0
+}]
+
+[node name="Soul" type="AnimatedSprite2D"]
+sprite_frames = SubResource("SpriteFrames_rugjy")
+animation = &"Start"
+autoplay = "Start"
+script = ExtResource("2_3rdvc")

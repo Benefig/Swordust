@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="tobius_resource" load_steps=3 format=3 uid="uid://b3lorf8wwe5tq"]
+
+[ext_resource type="Script" uid="uid://dmpafd8w6tjvu" path="res://stat_tobius.gd" id="1_l07ux"]
+[ext_resource type="SpriteFrames" uid="uid://dyrkrwenr53k7" path="res://Tobius/Sprites/Phrases/tobius_middle.tres" id="2_l07ux"]
+
+[resource]
+script = ExtResource("1_l07ux")
+power = 15.0
+speed = 70.0
+health = 220.0
+stamina_rate = 16.0
+sprite_sheet = ExtResource("2_l07ux")
+run_cd = 0.36
+metadata/_custom_type_script = "uid://dmpafd8w6tjvu"

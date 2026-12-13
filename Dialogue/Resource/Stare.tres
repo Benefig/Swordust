@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="DialogueText" load_steps=3 format=3 uid="uid://cio2e2bytoktu"]
+
+[ext_resource type="Script" uid="uid://clbtn3olthu5c" path="res://Dialogue/DialogueTextResource.gd" id="1_f0f1p"]
+[ext_resource type="Texture2D" uid="uid://c72fjx78lcety" path="res://Dialogue/Sprites/Nautare-Sheet.png" id="2_ic250"]
+
+[resource]
+script = ExtResource("1_f0f1p")
+speaker_name = "Naulit"
+speaker_img = ExtResource("2_ic250")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 2
+text = "......."
+text_speed = 5.0
+text_volume_db = 0
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = true
+metadata/_custom_type_script = "uid://clbtn3olthu5c"

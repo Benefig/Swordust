@@ -1,0 +1,107 @@
+[gd_scene load_steps=14 format=3 uid="uid://373dx7lngx0d"]
+
+[ext_resource type="Script" uid="uid://bx7rrwcjhhwbp" path="res://Naulit/Skills/waving.gd" id="1_m60xd"]
+[ext_resource type="Texture2D" uid="uid://60v83wqqqyih" path="res://Naulit/Skills/Sprites/Wave-Sheet.png" id="2_rypsn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x7oc2"]
+atlas = ExtResource("2_rypsn")
+region = Rect2(0, 96, 128, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jl7bj"]
+atlas = ExtResource("2_rypsn")
+region = Rect2(128, 96, 128, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gytor"]
+atlas = ExtResource("2_rypsn")
+region = Rect2(256, 96, 128, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l1gow"]
+atlas = ExtResource("2_rypsn")
+region = Rect2(0, 0, 128, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_im56d"]
+atlas = ExtResource("2_rypsn")
+region = Rect2(128, 0, 128, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_clxix"]
+atlas = ExtResource("2_rypsn")
+region = Rect2(256, 0, 128, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lwlqc"]
+atlas = ExtResource("2_rypsn")
+region = Rect2(384, 0, 128, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1yi12"]
+atlas = ExtResource("2_rypsn")
+region = Rect2(512, 0, 128, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0eltv"]
+atlas = ExtResource("2_rypsn")
+region = Rect2(640, 0, 128, 96)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jl7bj"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_x7oc2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jl7bj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gytor")
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"Burn",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l1gow")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_im56d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_clxix")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lwlqc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1yi12")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0eltv")
+}],
+"loop": false,
+"name": &"Fuga",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x7oc2"]
+size = Vector2(97, 40)
+
+[node name="Tall_Wave" type="Area2D"]
+collision_layer = 0
+script = ExtResource("1_m60xd")
+
+[node name="AnimSprite" type="AnimatedSprite2D" parent="."]
+unique_name_in_owner = true
+z_index = 1
+position = Vector2(0, -48)
+sprite_frames = SubResource("SpriteFrames_jl7bj")
+animation = &"Fuga"
+autoplay = "Fuga"
+frame = 5
+frame_progress = 1.0
+
+[node name="Col" type="CollisionShape2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -20)
+shape = SubResource("RectangleShape2D_x7oc2")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

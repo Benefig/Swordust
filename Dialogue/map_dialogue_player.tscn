@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cbgll1q4ymmdy"]
+
+[ext_resource type="Script" uid="uid://dn7s3ga24c3at" path="res://Dialogue/map_dialogue_player.gd" id="1_js2q2"]
+
+[node name="MapDialoguePlayer" type="Node2D"]
+script = ExtResource("1_js2q2")

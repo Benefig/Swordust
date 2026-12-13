@@ -1,0 +1,26 @@
+[gd_scene load_steps=4 format=3 uid="uid://c8ostnfyyljpc"]
+
+[ext_resource type="Texture2D" uid="uid://dgtlt048gylby" path="res://BG/Sprites/Ending-Sheet.png" id="1_lti8b"]
+[ext_resource type="Script" uid="uid://bcdjr2lhkjn2g" path="res://menu.gd" id="1_mae5d"]
+[ext_resource type="Texture2D" uid="uid://b6inf6ayngji7" path="res://UIs/Sprites/Menu/Play.png" id="2_ouk20"]
+
+[node name="Menu" type="Node2D"]
+script = ExtResource("1_mae5d")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(240, 135)
+texture = ExtResource("1_lti8b")
+hframes = 4
+frame = 3
+
+[node name="Button" type="Button" parent="."]
+offset_left = 172.0
+offset_top = 192.0
+offset_right = 276.0
+offset_bottom = 264.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+icon = ExtResource("2_ouk20")
+flat = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

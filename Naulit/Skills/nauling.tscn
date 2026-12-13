@@ -1,0 +1,234 @@
+[gd_scene load_steps=24 format=3 uid="uid://imrh8s280uct"]
+
+[ext_resource type="Script" uid="uid://dtqawjrhh6n4o" path="res://Naulit/Skills/nauling.gd" id="1_mo4t1"]
+[ext_resource type="Texture2D" uid="uid://cnubnve6mpv5x" path="res://Naulit/Skills/Sprites/Throw-Sheet.png" id="1_uxf6p"]
+[ext_resource type="Shader" uid="uid://hhhc45lyp1f1" path="res://UIs/hit_flash.gdshader" id="2_ic3st"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mdr1n"]
+resource_local_to_scene = true
+shader = ExtResource("2_ic3st")
+shader_parameter/flash_color = Color(0.992157, 0.823529, 0.929412, 1)
+shader_parameter/flash_value = 0.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mo4t1"]
+atlas = ExtResource("1_uxf6p")
+region = Rect2(0, 192, 64, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ic3st"]
+atlas = ExtResource("1_uxf6p")
+region = Rect2(64, 192, 64, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mdr1n"]
+atlas = ExtResource("1_uxf6p")
+region = Rect2(128, 192, 64, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_31ml6"]
+atlas = ExtResource("1_uxf6p")
+region = Rect2(192, 192, 64, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d6t2k"]
+atlas = ExtResource("1_uxf6p")
+region = Rect2(0, 48, 64, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lkh4r"]
+atlas = ExtResource("1_uxf6p")
+region = Rect2(0, 144, 64, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p2t6h"]
+atlas = ExtResource("1_uxf6p")
+region = Rect2(64, 144, 64, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3et1l"]
+atlas = ExtResource("1_uxf6p")
+region = Rect2(0, 96, 64, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d54u7"]
+atlas = ExtResource("1_uxf6p")
+region = Rect2(64, 96, 64, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3xnn6"]
+atlas = ExtResource("1_uxf6p")
+region = Rect2(128, 96, 64, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tdldv"]
+atlas = ExtResource("1_uxf6p")
+region = Rect2(192, 96, 64, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ph6dh"]
+atlas = ExtResource("1_uxf6p")
+region = Rect2(0, 0, 64, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1vgjl"]
+atlas = ExtResource("1_uxf6p")
+region = Rect2(64, 0, 64, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u8pw6"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_mo4t1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ic3st")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mdr1n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_31ml6")
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"Burn",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d6t2k")
+}],
+"loop": false,
+"name": &"Fall",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lkh4r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p2t6h")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_3et1l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d54u7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3xnn6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tdldv")
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": false,
+"name": &"SBurn",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ph6dh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1vgjl")
+}],
+"loop": true,
+"name": &"SIdle",
+"speed": 2.0
+}]
+
+[sub_resource type="Animation" id="Animation_sf3gp"]
+resource_name = "Hit_flash"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:material:shader_parameter/flash_value")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [1.0, 1.0, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_dmq77"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:material:shader_parameter/flash_value")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dmq77"]
+_data = {
+&"Hit_flash": SubResource("Animation_sf3gp"),
+&"RESET": SubResource("Animation_dmq77")
+}
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q28si"]
+radius = 18.1108
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_df6fr"]
+size = Vector2(28, 18)
+
+[node name="Nauling" type="RigidBody2D"]
+collision_layer = 4
+collision_mask = 2
+lock_rotation = true
+script = ExtResource("1_mo4t1")
+
+[node name="AnimSprite" type="AnimatedSprite2D" parent="."]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_mdr1n")
+position = Vector2(0, -9)
+sprite_frames = SubResource("SpriteFrames_u8pw6")
+animation = &"SBurn"
+autoplay = "SIdle"
+frame = 4
+frame_progress = 1.0
+flip_h = true
+
+[node name="AnimPlayer" type="AnimationPlayer" parent="AnimSprite"]
+unique_name_in_owner = true
+libraries = {
+&"": SubResource("AnimationLibrary_dmq77")
+}
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 3
+
+[node name="SCollision" type="CollisionShape2D" parent="Area2D"]
+unique_name_in_owner = true
+position = Vector2(0, -2)
+shape = SubResource("CircleShape2D_q28si")
+debug_color = Color(0.524141, 0.450936, 0.913001, 0.42)
+
+[node name="GCollision" type="CollisionShape2D" parent="Area2D"]
+unique_name_in_owner = true
+position = Vector2(0, 6)
+shape = SubResource("RectangleShape2D_df6fr")
+disabled = true
+debug_color = Color(0.288425, 0.624269, 0.251645, 0.42)
+
+[node name="SBCollision" type="CollisionShape2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -2)
+shape = SubResource("CircleShape2D_q28si")
+debug_color = Color(0.524141, 0.450936, 0.913001, 0.42)
+
+[node name="GBCollision" type="CollisionShape2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, 6)
+shape = SubResource("RectangleShape2D_df6fr")
+disabled = true
+debug_color = Color(0.288425, 0.624269, 0.251645, 0.42)
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

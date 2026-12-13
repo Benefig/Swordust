@@ -1,0 +1,2526 @@
+[gd_scene load_steps=141 format=3 uid="uid://deblqw5il2n0q"]
+
+[ext_resource type="Script" uid="uid://nlrhsha3vo5v" path="res://map.gd" id="1_05x41"]
+[ext_resource type="Texture2D" uid="uid://cxkb7ea6nh3cl" path="res://UIs/Sprites/Map/Wood.png" id="1_wijl4"]
+[ext_resource type="PackedScene" uid="uid://cdb1eklhj40we" path="res://UIs/map_menu.tscn" id="2_e0an3"]
+[ext_resource type="PackedScene" uid="uid://cbgll1q4ymmdy" path="res://Dialogue/map_dialogue_player.tscn" id="3_e0an3"]
+[ext_resource type="Script" uid="uid://dupvq8j2pma58" path="res://Dialogue/DialogueExportResource.gd" id="4_urblq"]
+[ext_resource type="Script" uid="uid://clbtn3olthu5c" path="res://Dialogue/DialogueTextResource.gd" id="5_iw27f"]
+[ext_resource type="Texture2D" uid="uid://c54u1x0yer5xr" path="res://UIs/Sprites/Arrow/SmolPointer-Sheet.png" id="6_71pa8"]
+[ext_resource type="AudioStream" uid="uid://cbig26fngpyl6" path="res://SFX/Dialogue/talk.wav" id="6_iw27f"]
+[ext_resource type="Texture2D" uid="uid://cibhqtc5wynk5" path="res://Dialogue/Sprites/Diary-Sheet.png" id="7_05x41"]
+[ext_resource type="Script" uid="uid://dp6cf5da7fv3a" path="res://Dialogue/DialogueFuncReasource.gd" id="9_4on3e"]
+[ext_resource type="Texture2D" uid="uid://nil2agbcpmvr" path="res://Dialogue/Sprites/Journal-Sheet.png" id="9_sb2pt"]
+[ext_resource type="Texture2D" uid="uid://de01ieagcb1kx" path="res://Dialogue/Sprites/Mail-Sheet.png" id="10_2wwcf"]
+[ext_resource type="Script" uid="uid://bq1n0x2k8xutc" path="res://Dialogue/DialogueChoiceResource.gd" id="10_bssq0"]
+[ext_resource type="Texture2D" uid="uid://dyooaoby26qyp" path="res://Dialogue/Sprites/TI1.png" id="10_oysan"]
+[ext_resource type="Texture2D" uid="uid://chc0uc676ov8p" path="res://Dialogue/Sprites/TI2.png" id="11_ooc2g"]
+[ext_resource type="Texture2D" uid="uid://m5us05hskt00" path="res://Dialogue/Sprites/TI3.png" id="12_2wwcf"]
+[ext_resource type="Texture2D" uid="uid://b4ddphhlgymf7" path="res://Dialogue/Sprites/TI4.png" id="13_wbpbn"]
+[ext_resource type="Texture2D" uid="uid://diaktfb6n3hc1" path="res://Dialogue/Sprites/TI5.png" id="14_a6rn7"]
+
+[sub_resource type="Resource" id="Resource_ir2v7"]
+script = ExtResource("5_iw27f")
+speaker_name = "Pointer"
+speaker_img = ExtResource("6_71pa8")
+speaker_img_Hframes = 2
+speaker_img_rest_frame = 0
+text = "Tutorial!
+Press [E] to continue dialogue."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_nw1h7"]
+script = ExtResource("5_iw27f")
+speaker_name = "Pointer"
+speaker_img = ExtResource("6_71pa8")
+speaker_img_Hframes = 2
+speaker_img_rest_frame = 0
+text = "Also Press [E] to interact with a sign or continue dialogue."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_x00dc"]
+script = ExtResource("10_bssq0")
+speaker_img = ExtResource("6_71pa8")
+speaker_img_Hframes = 2
+speaker_img_select_frame = 0
+text = "Press [Q] to skip dialogue.
+This is really importants!"
+choice_text = Array[String](["Got it!"])
+choice_function_call = Array[ExtResource("9_4on3e")]([null])
+metadata/_custom_type_script = "uid://bq1n0x2k8xutc"
+
+[sub_resource type="Resource" id="Resource_s38r4"]
+script = ExtResource("5_iw27f")
+speaker_name = "Pointer"
+speaker_img = ExtResource("6_71pa8")
+speaker_img_Hframes = 2
+speaker_img_rest_frame = 0
+text = "Try itttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_lu2wf"]
+script = ExtResource("5_iw27f")
+speaker_name = "Pointer"
+speaker_img = ExtResource("6_71pa8")
+speaker_img_Hframes = 2
+speaker_img_rest_frame = 0
+text = "Look for signs in the game—they’ll show you how to play."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_2ai8a"]
+script = ExtResource("5_iw27f")
+speaker_name = "Pointer"
+speaker_img = ExtResource("6_71pa8")
+speaker_img_Hframes = 2
+speaker_img_rest_frame = 0
+text = "Remember… When lost, seek me out and I’ll lead you to the end."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_to61r"]
+script = ExtResource("5_iw27f")
+speaker_name = "Pointer"
+speaker_img = ExtResource("6_71pa8")
+speaker_img_Hframes = 2
+speaker_img_rest_frame = 0
+text = "Loading..."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_hac6k"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "02/08/1549
+Today, my family and I moved into Oldmare Village.
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_e1wd7"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "It is on the steep of Windswept Hill, so it’s really windy. I really love it.
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_0t07s"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "The house we moved into is a small but quite cozy.
+I'll make this my comfy home!
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_xkcq7"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "Lately, I’ve been obsessed with writing in my lovely diary.
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_8uufd"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "I will write down everything I experience and enjoy in it. This will be fun!
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_u14w5"]
+script = ExtResource("5_iw27f")
+speaker_name = "Pointer"
+speaker_img = ExtResource("6_71pa8")
+speaker_img_Hframes = 2
+speaker_img_rest_frame = 0
+text = "Before you play let me teach you something!"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_v8ltx"]
+script = ExtResource("10_bssq0")
+speaker_img = ExtResource("6_71pa8")
+speaker_img_Hframes = 2
+speaker_img_select_frame = 0
+text = "Click on [Choice] to choose.
+"
+choice_text = Array[String](["Here."])
+choice_function_call = Array[ExtResource("9_4on3e")]([null])
+metadata/_custom_type_script = "uid://bq1n0x2k8xutc"
+
+[sub_resource type="Resource" id="Resource_rkwcw"]
+script = ExtResource("10_bssq0")
+speaker_img = ExtResource("6_71pa8")
+speaker_img_Hframes = 2
+speaker_img_select_frame = 0
+text = "Click on [Home Sprites] to select levels.
+"
+choice_text = Array[String](["Got it!"])
+choice_function_call = Array[ExtResource("9_4on3e")]([null])
+metadata/_custom_type_script = "uid://bq1n0x2k8xutc"
+
+[sub_resource type="Resource" id="Resource_0inej"]
+script = ExtResource("5_iw27f")
+speaker_name = "Pointer"
+speaker_img = ExtResource("6_71pa8")
+speaker_img_Hframes = 2
+speaker_img_rest_frame = 0
+text = "Enjoy!"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_6qsgm"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "12/08/1549
+What's that demon?
+What should I do?
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_ooc2g"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "13/08/1549
+Linda was found dead. She died trying to stop it from entering the village
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_snia4"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "That demon was later named ‘Naulit’.
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_hltbc"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "It is a newly discovered kind of demon—the ‘No Life’ Demon
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_tu3qe"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "It has “No Life,” so it can’t truly “Die.” Does that mean… it will come back?
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_epbps"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "Linda...
+Your death won't go to waste.
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_13qfn"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "This diary will now be my journal. I will record all the demons.
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_eq23i"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "And find a way to put you out for good.
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_m3ixl"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "Next time, I will use my sword to turn you to dust too.
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_sb2pt"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "12/08/1549
+This time, I will slay it for good. For all that I have left…
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_2wwcf"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "14/08/1559
+My family… father, mother…
+All burned down to ashes.
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_1f61l"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "They tried to put out the fire in the village but fell… becoming its fuel.
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_xi453"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "What’s the point of risking anything? I’ve only lost more. 
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_mj5vc"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "Why was I so iggnorance?
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_gqbix"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "14/08/1569
+This time, you will end for good.
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_oysan"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "15/08/1569
+Dusties are safe… but only Dustie.
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_w3fod"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "Her father burned while trying to put the flames out of her body.
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_odyyc"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "This place is cursed. Naulit… it has taken a lot from me.
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_tllk6"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "All I have left now is Dustie.
+Dylan…
+I will protect her at all costs.
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_osw0f"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "We both lost our loved ones to it. But at least we still have each other.
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_4t5is"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "Where are you now?
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_fao1u"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "15/08/1589
+Dustie has been turned to dust.
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_0f1nw"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "She fought Naulit, trying to redirect it away from the main city.
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_1oo61"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "But she got caught and burned to dust. There isn’t even a corpse left to bury.
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_f6c6j"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "The city is safe… but she is gone.
+And now…
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_io4bv"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "I risked it all… but in the end, it all turned to dust.
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_a2kna"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "Is it even worth the risk? For a biscuit that never comes.
+
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_tdegq"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "I just don’t know anymore.
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_4on3e"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "Come on…
+You can’t take anything from me now…
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_bssq0"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "16/08/1599
+I have started rebuilding my home… while reviving my memories as well.
+
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_gg5ps"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "I take a look at my journal.
+It was once a lovely diary, filled with the joys of my life.
+
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_tjtjp"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "Now stained with anger, ignorance, obsession, distress, and emptiness.
+
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_g4rra"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Journal"
+speaker_img = ExtResource("9_sb2pt")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "I flip it over.
+It becomes the diary I wrote as a child…
+
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_phj21"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "...
+Another thing I lost to the flame.
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_8t4ag"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "23/08/1599
+My birthday. Many gave me flowers for fighting for them.
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_15abh"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "I didn’t realize that, even while lost in obsession, I had protected so many.
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_eysjq"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "31/10/1599
+Demon’s Day. The day we dress as demons to lessen our influence on them.
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_jxuus"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "I volunteered at the school, teaching the young about how demons work.
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_2qwv4"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "25/12/1599
+Frozen Flame Festival. A celebration of the flame that keeps us warm.
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_meo86"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "I think I nearly forgot that the flame keeps us warm… and only burns if we touch it.
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_genr1"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = ".
+.
+Time has passed."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_u3e2p"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "16/08/1609
+I'm ready.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_jk4ss"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius's Diary"
+speaker_img = ExtResource("7_05x41")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "It's time to choose...
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_r5om4"]
+script = ExtResource("5_iw27f")
+speaker_name = "Linda's mail"
+speaker_img = ExtResource("10_2wwcf")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "09/08/1549
+Hey, kid! Auntie’s back!
+Hope you haven’t forgotten your training!
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_y0s0d"]
+script = ExtResource("5_iw27f")
+speaker_name = "Linda's mail"
+speaker_img = ExtResource("10_2wwcf")
+speaker_img_Hframes = 4
+speaker_img_rest_frame = 0
+text = "I’ll be around in three days or more.
+Prepare yourself!
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_1xagg"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("10_oysan")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "Aunt Linda is the leader of the Bernas Warriors. She is truly a warrior of the kingdom!
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_urahp"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("10_oysan")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "I can’t wait to see her and show her what I’ve learned.
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_iwan2"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("10_oysan")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "I’m really excited! There’s so much I want to tell her.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_ghp42"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("10_oysan")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "—about life here and my lovely diary too.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_jky6x"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("10_oysan")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "12/09/1549
+Auntie is coming!
+I guess I’ll go meet her on the road.
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_cskkv"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("10_oysan")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "But today, there’s a smell of flame drifting through the air
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_028i1"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("10_oysan")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "Something isn’t right…
+But she’ll be fine, right?
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_4sf5t"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("10_oysan")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "Chilhood...
+A decade of anger.
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_3mr0t"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("11_ooc2g")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "13/08/1554
+We’ve fixed our house.
+I’ve trained hard since the day Auntie left.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_xbf5p"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("11_ooc2g")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "This time, it will be different.
+I will protect all I can!
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_na5ms"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("11_ooc2g")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "“Risk it for the biscuit,” they say. I will risk it, even if my life burns too.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_28eae"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("11_ooc2g")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "I then began my work, writing in my journal,
+researching those demons.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_xjstq"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("11_ooc2g")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "From what I know, demons are born from the collective influence of people.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_nkomr"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("11_ooc2g")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "Their form and power depend on people’s perspectives.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_gref6"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("11_ooc2g")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "That’s why many call them “world sentiments.”"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_6ye1a"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("11_ooc2g")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "How can thought manifest into such an abomination?"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_6sq2s"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("11_ooc2g")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "13/08/1559
+It’s back. I can smell its flame."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_kwd4m"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("11_ooc2g")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "This time, you will go down!
+I can take you on my own!"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_4v3wx"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("11_ooc2g")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "Teen...
+A decade of ignorrance.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_y1wlr"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("12_2wwcf")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "14/08/1564
+Attending my loved ones’ funeral… again.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_ojpgx"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("12_2wwcf")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "Now, with no family left and my home burned, my goal has shifted to Naulit."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_f65ro"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("12_2wwcf")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "I then joined the Knights of Sydus—a squad specialized in hunting demons.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_40dlo"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("12_2wwcf")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "Hope to learn more about those demons… to find their weakness.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_ehk1y"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("12_2wwcf")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "How their powers work, and how people’s influence alters them."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_8x52i"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("12_2wwcf")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "Also met Dylan along with his daughter, Dustie."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_wly3l"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("12_2wwcf")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "They moved here because house prices around here have dropped."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_pu337"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("12_2wwcf")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "We became friends and talked about many things.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_gqiyg"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("12_2wwcf")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "I warned them about Naulit, but they said it would be fine because I am here.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_wkw5u"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("12_2wwcf")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "They live next door, so they occasionally come to help me rebuild my home.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_n2jt6"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("12_2wwcf")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "14/08/1569
+It came back as I expected.
+It comes in a cycle of a decade."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_p6qp2"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("12_2wwcf")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "I prepared everything, from analyzing its movements to exploiting its weaknesses.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_l537t"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("12_2wwcf")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "I slew hundreds of them in the hunt."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_s2qvx"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("12_2wwcf")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "This time, even if I can’t put it down, I can still protect everyone.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_h75vw"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("12_2wwcf")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "Adulthood...
+A decade of obession.
+
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_7vxqa"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("13_wbpbn")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "15/08/1579
+Dustie has moved into my house."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_7b682"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("13_wbpbn")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "She is kind and strong. Together, we rebuilt our home."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_bn158"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("13_wbpbn")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "It is a pleasant time. She wants me to train her, so I do."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_iixrc"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("13_wbpbn")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "I then trained her like Linda. Now, she is quite skilled."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_fmnre"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("13_wbpbn")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "But after all the good, that thing still haunts me—Naulit..."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_javch"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("13_wbpbn")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "It’s been three decades since I’ve learned about the demons."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_1x118"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("13_wbpbn")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "I try to find the commonality in them, hoping to put its flame out for good."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_rvjmm"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("13_wbpbn")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "But this thing is so different, like a force of nature. Is it inevitable?"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_mncff"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("13_wbpbn")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "For a decade, it didn’t come in its cycle, so I was always in distress about it."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_qw8h8"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("13_wbpbn")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "15/08/1589
+It's been two decades since I slashed it down."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_pn4ks"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("13_wbpbn")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "Is it really gone? As I thought, I smell burning flesh in the breeze.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_52mmh"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("13_wbpbn")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "I told Dustie about Naulit’s cycle so she could avoid it.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_j2qo0"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("13_wbpbn")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "Dustie! Where are you right now? Please don’t…
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_meq34"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("13_wbpbn")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "Midlife...
+Two decades of ditress.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_yy28u"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("14_a6rn7")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "15/08/1594
+I rebuilt my home again, but it feels very empty inside."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_isl4p"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("14_a6rn7")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "Why should I rebuild it when, eventually, it will be burned again?
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_rw42n"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("14_a6rn7")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "Why would I plant it when, eventually, it will be burnned down?"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_hdfh6"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("14_a6rn7")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "Why must I risk it when only dust is left for me?
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_6g10r"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("14_a6rn7")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "Why did I fight, when I only lost and lost? It doesn’t even have a life to lose.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_a454a"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("14_a6rn7")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "15/08/1599
+Here it comes… again.
+How many times has it already been?
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_te172"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("14_a6rn7")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "Elderhood...
+A decade of emptiness.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_2kko2"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("14_a6rn7")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "15/08/1609
+I'm prepared for the last fight—this time, against myself."
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_pr3xn"]
+script = ExtResource("9_4on3e")
+target_path = NodePath("../../MapMenu")
+function_name = "_past_go"
+function_arguments = []
+hide_dialogue_box = false
+wait_for_signal_to_continue = ""
+metadata/_custom_type_script = "uid://dp6cf5da7fv3a"
+
+[sub_resource type="Resource" id="Resource_0yl6o"]
+script = ExtResource("10_bssq0")
+speaker_img = ExtResource("14_a6rn7")
+speaker_img_Hframes = 8
+speaker_img_select_frame = 0
+text = "Am I ready?
+(There is no turning back.)"
+choice_text = Array[String](["Ofcourse!", "Hold on.."])
+choice_function_call = Array[ExtResource("9_4on3e")]([SubResource("Resource_pr3xn"), null])
+metadata/_custom_type_script = "uid://bq1n0x2k8xutc"
+
+[sub_resource type="Resource" id="Resource_kpdfo"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("14_a6rn7")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "16/08/1609
+I’ve let go of all my past, and now I’m ready!"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_gb7xl"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("14_a6rn7")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "This time, it isn’t a fight—it is a choice. Is the biscuit worth the risk?"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_vbtoe"]
+script = ExtResource("5_iw27f")
+speaker_name = "Tobius"
+speaker_img = ExtResource("14_a6rn7")
+speaker_img_Hframes = 8
+speaker_img_rest_frame = 0
+text = "Peace... at last.
+"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[node name="Map" type="Node2D"]
+script = ExtResource("1_05x41")
+
+[node name="Wood" type="Sprite2D" parent="."]
+position = Vector2(240, 135)
+texture = ExtResource("1_wijl4")
+
+[node name="MapMenu" parent="." instance=ExtResource("2_e0an3")]
+
+[node name="DiRlogue" type="Node2D" parent="."]
+
+[node name="RE1" parent="DiRlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_ir2v7"), SubResource("Resource_nw1h7"), SubResource("Resource_x00dc"), SubResource("Resource_s38r4"), SubResource("Resource_lu2wf"), SubResource("Resource_2ai8a"), SubResource("Resource_to61r"), SubResource("Resource_hac6k"), SubResource("Resource_e1wd7"), SubResource("Resource_0t07s"), SubResource("Resource_xkcq7"), SubResource("Resource_8uufd"), SubResource("Resource_u14w5"), SubResource("Resource_v8ltx"), SubResource("Resource_rkwcw"), SubResource("Resource_0inej")])
+
+[node name="R1" parent="DiRlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_6qsgm")])
+
+[node name="RE2" parent="DiRlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_ooc2g"), SubResource("Resource_snia4"), SubResource("Resource_hltbc"), SubResource("Resource_tu3qe"), SubResource("Resource_epbps"), SubResource("Resource_13qfn"), SubResource("Resource_eq23i"), SubResource("Resource_m3ixl")])
+
+[node name="R2" parent="DiRlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_sb2pt")])
+
+[node name="RE3" parent="DiRlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_2wwcf"), SubResource("Resource_1f61l"), SubResource("Resource_xi453"), SubResource("Resource_mj5vc")])
+
+[node name="R3" parent="DiRlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_gqbix")])
+
+[node name="RE4" parent="DiRlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_oysan"), SubResource("Resource_w3fod"), SubResource("Resource_odyyc"), SubResource("Resource_tllk6"), SubResource("Resource_osw0f")])
+
+[node name="R4" parent="DiRlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_4t5is")])
+
+[node name="RE5" parent="DiRlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_fao1u"), SubResource("Resource_0f1nw"), SubResource("Resource_1oo61"), SubResource("Resource_f6c6j"), SubResource("Resource_io4bv"), SubResource("Resource_a2kna"), SubResource("Resource_tdegq")])
+
+[node name="R5" parent="DiRlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_4on3e")])
+
+[node name="RE6" parent="DiRlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_bssq0"), SubResource("Resource_gg5ps"), SubResource("Resource_tjtjp"), SubResource("Resource_g4rra"), SubResource("Resource_phj21"), SubResource("Resource_8t4ag"), SubResource("Resource_15abh"), SubResource("Resource_eysjq"), SubResource("Resource_jxuus"), SubResource("Resource_2qwv4"), SubResource("Resource_meo86"), SubResource("Resource_genr1"), SubResource("Resource_u3e2p")])
+
+[node name="R6" parent="DiRlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_jk4ss")])
+
+[node name="DiBlogue" type="Node2D" parent="."]
+
+[node name="BE1" parent="DiBlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_r5om4"), SubResource("Resource_y0s0d"), SubResource("Resource_1xagg"), SubResource("Resource_urahp"), SubResource("Resource_iwan2"), SubResource("Resource_ghp42")])
+
+[node name="B1" parent="DiBlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_jky6x"), SubResource("Resource_cskkv"), SubResource("Resource_028i1")])
+
+[node name="BP1" parent="DiBlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_4sf5t")])
+
+[node name="BE2" parent="DiBlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_3mr0t"), SubResource("Resource_xbf5p"), SubResource("Resource_na5ms"), SubResource("Resource_28eae"), SubResource("Resource_xjstq"), SubResource("Resource_nkomr"), SubResource("Resource_gref6"), SubResource("Resource_6ye1a")])
+
+[node name="B2" parent="DiBlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_6sq2s"), SubResource("Resource_kwd4m")])
+
+[node name="BP2" parent="DiBlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_4v3wx")])
+
+[node name="BE3" parent="DiBlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_y1wlr"), SubResource("Resource_ojpgx"), SubResource("Resource_f65ro"), SubResource("Resource_40dlo"), SubResource("Resource_ehk1y"), SubResource("Resource_8x52i"), SubResource("Resource_wly3l"), SubResource("Resource_pu337"), SubResource("Resource_gqiyg"), SubResource("Resource_wkw5u"), null])
+
+[node name="B3" parent="DiBlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_n2jt6"), SubResource("Resource_p6qp2"), SubResource("Resource_l537t"), SubResource("Resource_s2qvx")])
+
+[node name="BP3" parent="DiBlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_h75vw")])
+
+[node name="BE4" parent="DiBlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_7vxqa"), SubResource("Resource_7b682"), SubResource("Resource_bn158"), SubResource("Resource_iixrc"), SubResource("Resource_fmnre"), SubResource("Resource_javch"), SubResource("Resource_1x118"), SubResource("Resource_rvjmm"), SubResource("Resource_mncff")])
+
+[node name="B4" parent="DiBlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_qw8h8"), SubResource("Resource_pn4ks"), SubResource("Resource_52mmh"), SubResource("Resource_j2qo0")])
+
+[node name="BP4" parent="DiBlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_meq34")])
+
+[node name="BE5" parent="DiBlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_yy28u"), SubResource("Resource_isl4p"), SubResource("Resource_rw42n"), SubResource("Resource_hdfh6"), SubResource("Resource_6g10r")])
+
+[node name="B5" parent="DiBlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_a454a")])
+
+[node name="BP5" parent="DiBlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_te172")])
+
+[node name="BE6" parent="DiBlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_2kko2"), SubResource("Resource_0yl6o")])
+
+[node name="B6" parent="DiBlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_kpdfo"), SubResource("Resource_gb7xl")])
+
+[node name="BP6" parent="DiBlogue" instance=ExtResource("3_e0an3")]
+unique_name_in_owner = true
+override_dialogue_position = true
+override_position = Vector2(240, 212)
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_vbtoe")])

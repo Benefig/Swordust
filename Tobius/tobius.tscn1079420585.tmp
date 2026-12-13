@@ -1,0 +1,140 @@
+[gd_scene load_steps=13 format=3 uid="uid://chs7gorxng5pa"]
+
+[ext_resource type="Script" uid="uid://ynma6mq075t7" path="res://Tobius/tobius.gd" id="1_uaq65"]
+[ext_resource type="Shader" uid="uid://hhhc45lyp1f1" path="res://UIs/hit_flash.gdshader" id="2_8xpb6"]
+[ext_resource type="SpriteFrames" uid="uid://dnt0tdhvefuue" path="res://Tobius/Sprites/Phrases/tobius_child.tres" id="3_ucjjj"]
+[ext_resource type="PackedScene" uid="uid://00shaditar6x" path="res://UIs/health_bar.tscn" id="4_x3xlx"]
+[ext_resource type="PackedScene" uid="uid://b60pfmm831ths" path="res://UIs/stamina_bar.tscn" id="5_ardat"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3wk45"]
+shader = ExtResource("2_8xpb6")
+shader_parameter/flash_color = Color(1, 1, 1, 1)
+shader_parameter/flash_value = 0.0
+
+[sub_resource type="Animation" id="Animation_x3xlx"]
+resource_name = "Flashing"
+length = 0.375
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:material:shader_parameter/flash_value")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.18, 0.366667),
+"transitions": PackedFloat32Array(0, 0, 0),
+"update": 0,
+"values": [0.0, 1.0, 1.0]
+}
+
+[sub_resource type="Animation" id="Animation_3wk45"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:material:shader_parameter/flash_value")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ardat"]
+_data = {
+&"Flashing": SubResource("Animation_x3xlx"),
+&"RESET": SubResource("Animation_3wk45")
+}
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_iekbm"]
+radius = 8.0
+height = 34.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3wk45"]
+size = Vector2(31, 43)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hg2wu"]
+size = Vector2(28, 19)
+
+[node name="Tobius" type="CharacterBody2D" groups=["Player"]]
+collision_mask = 2
+script = ExtResource("1_uaq65")
+
+[node name="AnimSprite" type="AnimatedSprite2D" parent="."]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_3wk45")
+position = Vector2(0, -7)
+sprite_frames = ExtResource("3_ucjjj")
+animation = &"Idle"
+autoplay = "Idle"
+
+[node name="AnimPlayer" type="AnimationPlayer" parent="AnimSprite"]
+unique_name_in_owner = true
+libraries = {
+&"": SubResource("AnimationLibrary_ardat")
+}
+
+[node name="Collision" type="CollisionShape2D" parent="."]
+unique_name_in_owner = true
+shape = SubResource("CapsuleShape2D_iekbm")
+
+[node name="Atk1" type="Timer" parent="."]
+unique_name_in_owner = true
+wait_time = 0.5
+one_shot = true
+
+[node name="Atk2" type="Timer" parent="."]
+unique_name_in_owner = true
+wait_time = 0.5
+one_shot = true
+
+[node name="Atk" type="Timer" parent="."]
+unique_name_in_owner = true
+wait_time = 0.05
+one_shot = true
+
+[node name="Slash" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 4
+
+[node name="Slash1" type="CollisionShape2D" parent="Slash"]
+unique_name_in_owner = true
+position = Vector2(15.5, -5.5)
+shape = SubResource("RectangleShape2D_3wk45")
+disabled = true
+debug_color = Color(0.423896, 0.516498, 0.825619, 0.42)
+
+[node name="Slash3" type="CollisionShape2D" parent="Slash"]
+unique_name_in_owner = true
+position = Vector2(14, 6.5)
+shape = SubResource("RectangleShape2D_hg2wu")
+disabled = true
+debug_color = Color(0.984329, 0, 0.344612, 0.42)
+
+[node name="Ray" type="RayCast2D" parent="."]
+unique_name_in_owner = true
+target_position = Vector2(20, 0)
+collision_mask = 5
+hit_from_inside = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="HealthBar" parent="CanvasLayer" instance=ExtResource("4_x3xlx")]
+unique_name_in_owner = true
+offset_left = 54.0
+offset_top = 51.06
+offset_right = 48.0
+offset_bottom = 56.94
+
+[node name="StaminaBar" parent="CanvasLayer" instance=ExtResource("5_ardat")]
+unique_name_in_owner = true
+offset_left = 155.16
+offset_top = 48.13
+offset_right = 154.84
+offset_bottom = 47.87
+
+[connection signal="timeout" from="Atk" to="." method="_on_atk_timeout"]
+[connection signal="body_entered" from="Slash" to="." method="_on_slash_body_entered"]

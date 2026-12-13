@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://cvn2f7ewtcysb"]
+
+[ext_resource type="AudioStream" uid="uid://dksyslknqdpx8" path="res://Music/Boss.wav" id="1_loq53"]
+[ext_resource type="Script" uid="uid://cpucf31cvql7n" path="res://Music/audio_player.gd" id="1_wssxc"]
+
+[node name="AudioPlayer" type="AudioStreamPlayer"]
+process_mode = 3
+stream = ExtResource("1_loq53")
+volume_db = -16.0
+script = ExtResource("1_wssxc")

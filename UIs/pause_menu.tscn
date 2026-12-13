@@ -1,0 +1,297 @@
+[gd_scene load_steps=13 format=3 uid="uid://vo5arqmtbcyj"]
+
+[ext_resource type="Script" uid="uid://eduib6usmbx2" path="res://UIs/pause_menu.gd" id="1_325h5"]
+[ext_resource type="Texture2D" uid="uid://cqfdge1cfr6h1" path="res://UIs/Sprites/Menu/Menu-sheet.png" id="1_bk1aa"]
+[ext_resource type="Shader" uid="uid://c3h02r558iijd" path="res://UIs/pause_menu.gdshader" id="1_hl3ps"]
+[ext_resource type="Texture2D" uid="uid://iwxvkf61ot2s" path="res://UIs/Sprites/Menu/Pin-Sheet.png" id="2_hl3ps"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_325h5"]
+shader = ExtResource("1_hl3ps")
+shader_parameter/lod = 0.0
+
+[sub_resource type="Animation" id="Animation_hl3ps"]
+resource_name = "Blur"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:material:shader_parameter/lod")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+
+[sub_resource type="Animation" id="Animation_325h5"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:material:shader_parameter/lod")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_78ox0"]
+_data = {
+&"Blur": SubResource("Animation_hl3ps"),
+&"RESET": SubResource("Animation_325h5")
+}
+
+[sub_resource type="Animation" id="Animation_h8a3b"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Menu:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.261799]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Menu:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(240, 286)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Menu:z_index")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_78ox0"]
+resource_name = "Swing"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Menu:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.33, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0872665, -0.0872665, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_pouh7"]
+resource_name = "Swoosh"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Menu:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.5),
+"transitions": PackedFloat32Array(0.5, 2, 1),
+"update": 0,
+"values": [Vector2(240, 286), Vector2(240, 0), Vector2(240, 20)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Menu:z_index")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [0, 1, 0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Menu:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [-0.0872665, 0.0, 0.0872665]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_4gy00"]
+_data = {
+&"RESET": SubResource("Animation_h8a3b"),
+&"Swing": SubResource("Animation_78ox0"),
+&"Swoosh": SubResource("Animation_pouh7")
+}
+
+[node name="PauseMenu" type="Control"]
+process_mode = 3
+z_index = 2
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -480.0
+offset_bottom = -270.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_325h5")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_325h5")
+custom_minimum_size = Vector2(1.8, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 480.0
+offset_bottom = 270.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Menu" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+texture_filter = 1
+position = Vector2(240, 286)
+rotation = -0.261799
+texture = ExtResource("1_bk1aa")
+offset = Vector2(0, 91)
+hframes = 5
+
+[node name="Control" type="Control" parent="Menu"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -122.0
+offset_top = -1.99997
+offset_right = 121.0
+offset_bottom = 227.0
+
+[node name="Map" type="Button" parent="Menu"]
+offset_left = -43.0
+offset_top = 29.0
+offset_right = 43.0
+offset_bottom = 59.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_hover_color = Color(0.6, 0.901961, 0.372549, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0.6, 0.901961, 0.372549, 1)
+theme_override_colors/font_pressed_color = Color(0.6, 0.901961, 0.372549, 1)
+theme_override_font_sizes/font_size = 12
+text = "Map"
+flat = true
+icon_alignment = 1
+
+[node name="Main" type="Button" parent="Menu"]
+offset_left = -43.0
+offset_top = 69.0
+offset_right = 43.0
+offset_bottom = 99.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_hover_color = Color(0, 0.803922, 0.976471, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0, 0.803922, 0.976471, 1)
+theme_override_colors/font_pressed_color = Color(0, 0.803922, 0.976471, 1)
+theme_override_font_sizes/font_size = 10
+text = "Main Menu"
+flat = true
+icon_alignment = 1
+
+[node name="Restart" type="Button" parent="Menu"]
+offset_left = -43.0
+offset_top = 109.0
+offset_right = 43.0
+offset_bottom = 139.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_hover_color = Color(0.858824, 0.247059, 0.992157, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0.858824, 0.247059, 0.992157, 1)
+theme_override_colors/font_pressed_color = Color(0.858824, 0.247059, 0.992157, 1)
+theme_override_font_sizes/font_size = 12
+text = "Restart"
+flat = true
+
+[node name="Quit" type="Button" parent="Menu"]
+offset_left = -43.0
+offset_top = 149.0
+offset_right = 43.0
+offset_bottom = 179.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_hover_color = Color(0.917647, 0.196078, 0.235294, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0.917647, 0.196078, 0.235294, 1)
+theme_override_colors/font_pressed_color = Color(0.917647, 0.196078, 0.235294, 1)
+theme_override_font_sizes/font_size = 10
+text = "Quit Game"
+flat = true
+icon_alignment = 1
+
+[node name="Pin" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(240, 30)
+texture = ExtResource("2_hl3ps")
+hframes = 4
+
+[node name="Pause" type="Button" parent="Pin"]
+offset_left = -15.0
+offset_top = -15.0
+offset_right = 15.0
+offset_bottom = 15.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+mouse_default_cursor_shape = 2
+flat = true
+icon_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+unique_name_in_owner = true
+libraries = {
+&"": SubResource("AnimationLibrary_78ox0")
+}
+
+[node name="Swing" type="AnimationPlayer" parent="."]
+unique_name_in_owner = true
+libraries = {
+&"": SubResource("AnimationLibrary_4gy00")
+}
+
+[connection signal="pressed" from="Menu/Map" to="." method="_on_map_pressed"]
+[connection signal="pressed" from="Menu/Main" to="." method="_on_main_pressed"]
+[connection signal="pressed" from="Menu/Restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="Menu/Quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="Pin/Pause" to="." method="_on_pause_pressed"]

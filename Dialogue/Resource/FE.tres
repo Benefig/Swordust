@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="DialogueText" load_steps=4 format=3 uid="uid://dn6wv3slisvpb"]
+
+[ext_resource type="Script" uid="uid://clbtn3olthu5c" path="res://Dialogue/DialogueTextResource.gd" id="1_8p0nv"]
+[ext_resource type="Texture2D" uid="uid://cagoaulxbyd14" path="res://Dialogue/Sprites/TS5.png" id="2_8p0nv"]
+[ext_resource type="AudioStream" uid="uid://cbig26fngpyl6" path="res://SFX/Dialogue/talk.wav" id="3_b6aao"]
+
+[resource]
+script = ExtResource("1_8p0nv")
+speaker_name = "Tobius"
+speaker_img = ExtResource("2_8p0nv")
+speaker_img_Hframes = 6
+speaker_img_rest_frame = 5
+text = "F6
+
+
+
+
+
+"
+text_speed = 20.0
+text_sound = ExtResource("3_b6aao")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = true
+metadata/_custom_type_script = "uid://clbtn3olthu5c"

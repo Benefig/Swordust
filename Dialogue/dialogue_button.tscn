@@ -1,0 +1,29 @@
+[gd_scene load_steps=6 format=3 uid="uid://7cvqwjowf4wl"]
+
+[ext_resource type="Texture2D" uid="uid://drwqf8kuc6mjh" path="res://Dialogue/Sprites/Button.png" id="1_y5l1o"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_je7no"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4mhv5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yuexw"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2tthl"]
+
+[node name="DialogueButton" type="Button"]
+offset_right = 36.0
+offset_bottom = 14.0
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme_override_colors/font_hover_color = Color(0.917647, 0.196078, 0.235294, 1)
+theme_override_colors/font_color = Color(0.223529, 0.121569, 0.129412, 1)
+theme_override_colors/font_focus_color = Color(0.917647, 0.196078, 0.235294, 1)
+theme_override_colors/font_pressed_color = Color(0.917647, 0.196078, 0.235294, 1)
+theme_override_font_sizes/font_size = 8
+theme_override_styles/focus = SubResource("StyleBoxEmpty_je7no")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_4mhv5")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_yuexw")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_2tthl")
+text = "grdgz"
+icon = ExtResource("1_y5l1o")
+icon_alignment = 1
