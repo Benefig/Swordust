@@ -137,19 +137,22 @@ func _choice_button_pressed(target_node: Node, wait_for_signal_to_continue: Stri
 	next_item = true
 	
 func _text_resource(i: DialogueText) -> void:
+	await get_tree().process_frame
+	
 	speaker_name.text = i.speaker_name
 	dialogue_sound.stream = i.text_sound
 	dialogue_sound.volume_db = i.text_volume_db
+
 	var camera: Camera2D = get_viewport().get_camera_2d()
 	if camera && i.camera_position != Vector2(999.999, 999.999):
 		var camera_tween: Tween = create_tween().set_trans(Tween.TRANS_SINE)
 		camera_tween.tween_property(camera, "global_position", i.camera_position, i.camera_transition_time)
-	
+
 	if current_dialogue_item == 0:
 		panel.play("Open")
 		await panel.animation_finished
 		h_box_container.visible = true
-	
+
 	if !i.speaker_img:
 		speaker_parent.visible = false
 	else:
@@ -157,24 +160,31 @@ func _text_resource(i: DialogueText) -> void:
 		speaker_sprite.texture = i.speaker_img
 		speaker_sprite.hframes = i.speaker_img_Hframes
 		speaker_sprite.frame = 0
-		
+
 	dialogue_label.visible_characters = 0
 	dialogue_label.text = i.text
+
 	var text_without_square_brackets: String = _text_without_square_brakets(i.text)
 	var total_characters: int = text_without_square_brackets.length()
 	var character_timer: float = 0.0
+	var skipped: bool = false
+
 	while dialogue_label.visible_characters < total_characters:
-		if Input.is_action_just_pressed("Kill"):
+		if Input.is_action_just_pressed("Accept"):
 			dialogue_label.visible_characters = total_characters
+			skipped = true
 			break
-		
+
 		character_timer += get_process_delta_time()
-		if character_timer >= (1.0 / (i.text_speed)) or text_without_square_brackets[dialogue_label.visible_characters] == " ":
+
+		if character_timer >= (1.0 / i.text_speed) or text_without_square_brackets[dialogue_label.visible_characters] == " ":
 			var character: String = text_without_square_brackets[dialogue_label.visible_characters]
 			dialogue_label.visible_characters += 1
+
 			if character != " ":
 				dialogue_sound.pitch_scale = randf_range(i.text_volume_pitch_min, i.text_volume_pitch_max)
 				dialogue_sound.play()
+
 				if i.speaker_img_Hframes != 1 && played == false:
 					if speaker_sprite.frame < i.speaker_img_Hframes - 1:
 						if speaker_sprite.frame == i.speaker_img_Hframes - 2 && i.one_shot:
@@ -183,16 +193,24 @@ func _text_resource(i: DialogueText) -> void:
 							speaker_sprite.frame += 1
 					else:
 						speaker_sprite.frame = 0
+
 			character_timer = 0.0
+
 		await get_tree().process_frame
+
 	speaker_sprite.frame = min(i.speaker_img_rest_frame, i.speaker_img_Hframes - 1)
-	
+
+	if skipped:
+		while Input.is_action_pressed("Accept"):
+			await get_tree().process_frame
+
 	while true:
 		await get_tree().process_frame
-		if dialogue_label.visible_characters == total_characters:
-			if Input.is_action_just_pressed("Accept"):
-				current_dialogue_item += 1
-				next_item = true
+
+		if Input.is_action_just_pressed("Accept"):
+			current_dialogue_item += 1
+			next_item = true
+			return
 
 func _text_without_square_brakets(text: String) -> String:
 	var result: String = ""

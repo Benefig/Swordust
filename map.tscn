@@ -1,4 +1,4 @@
-[gd_scene load_steps=141 format=3 uid="uid://deblqw5il2n0q"]
+[gd_scene load_steps=140 format=3 uid="uid://deblqw5il2n0q"]
 
 [ext_resource type="Script" uid="uid://nlrhsha3vo5v" path="res://map.gd" id="1_05x41"]
 [ext_resource type="Texture2D" uid="uid://cxkb7ea6nh3cl" path="res://UIs/Sprites/Map/Wood.png" id="1_wijl4"]
@@ -37,67 +37,15 @@ camera_transition_time = 1.0
 one_shot = false
 metadata/_custom_type_script = "uid://clbtn3olthu5c"
 
-[sub_resource type="Resource" id="Resource_nw1h7"]
-script = ExtResource("5_iw27f")
-speaker_name = "Pointer"
-speaker_img = ExtResource("6_71pa8")
-speaker_img_Hframes = 2
-speaker_img_rest_frame = 0
-text = "Also Press [E] to interact with a sign or continue dialogue."
-text_speed = 20.0
-text_sound = ExtResource("6_iw27f")
-text_volume_db = -16
-text_volume_pitch_min = 0.85
-text_volume_pitch_max = 1.15
-camera_position = Vector2(999.999, 999.999)
-camera_transition_time = 1.0
-one_shot = false
-metadata/_custom_type_script = "uid://clbtn3olthu5c"
-
 [sub_resource type="Resource" id="Resource_x00dc"]
 script = ExtResource("10_bssq0")
 speaker_img = ExtResource("6_71pa8")
 speaker_img_Hframes = 2
 speaker_img_select_frame = 0
-text = "Press [Q] to skip dialogue.
-This is really importants!"
+text = "Also Press [E] to Skip dialogue."
 choice_text = Array[String](["Got it!"])
 choice_function_call = Array[ExtResource("9_4on3e")]([null])
 metadata/_custom_type_script = "uid://bq1n0x2k8xutc"
-
-[sub_resource type="Resource" id="Resource_s38r4"]
-script = ExtResource("5_iw27f")
-speaker_name = "Pointer"
-speaker_img = ExtResource("6_71pa8")
-speaker_img_Hframes = 2
-speaker_img_rest_frame = 0
-text = "Try itttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt."
-text_speed = 20.0
-text_sound = ExtResource("6_iw27f")
-text_volume_db = -16
-text_volume_pitch_min = 0.85
-text_volume_pitch_max = 1.15
-camera_position = Vector2(999.999, 999.999)
-camera_transition_time = 1.0
-one_shot = false
-metadata/_custom_type_script = "uid://clbtn3olthu5c"
-
-[sub_resource type="Resource" id="Resource_lu2wf"]
-script = ExtResource("5_iw27f")
-speaker_name = "Pointer"
-speaker_img = ExtResource("6_71pa8")
-speaker_img_Hframes = 2
-speaker_img_rest_frame = 0
-text = "Look for signs in the game—they’ll show you how to play."
-text_speed = 20.0
-text_sound = ExtResource("6_iw27f")
-text_volume_db = -16
-text_volume_pitch_min = 0.85
-text_volume_pitch_max = 1.15
-camera_position = Vector2(999.999, 999.999)
-camera_transition_time = 1.0
-one_shot = false
-metadata/_custom_type_script = "uid://clbtn3olthu5c"
 
 [sub_resource type="Resource" id="Resource_2ai8a"]
 script = ExtResource("5_iw27f")
@@ -105,7 +53,34 @@ speaker_name = "Pointer"
 speaker_img = ExtResource("6_71pa8")
 speaker_img_Hframes = 2
 speaker_img_rest_frame = 0
-text = "Remember… When lost, seek me out and I’ll lead you to the end."
+text = "Try itttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt!"
+text_speed = 20.0
+text_sound = ExtResource("6_iw27f")
+text_volume_db = -16
+text_volume_pitch_min = 0.85
+text_volume_pitch_max = 1.15
+camera_position = Vector2(999.999, 999.999)
+camera_transition_time = 1.0
+one_shot = false
+metadata/_custom_type_script = "uid://clbtn3olthu5c"
+
+[sub_resource type="Resource" id="Resource_nw1h7"]
+script = ExtResource("10_bssq0")
+speaker_img = ExtResource("6_71pa8")
+speaker_img_Hframes = 2
+speaker_img_select_frame = 0
+text = "Press [E] too to interact with the sign."
+choice_text = Array[String](["OK!"])
+choice_function_call = Array[ExtResource("9_4on3e")]([null])
+metadata/_custom_type_script = "uid://bq1n0x2k8xutc"
+
+[sub_resource type="Resource" id="Resource_lu2wf"]
+script = ExtResource("5_iw27f")
+speaker_name = "Pointer"
+speaker_img = ExtResource("6_71pa8")
+speaker_img_Hframes = 2
+speaker_img_rest_frame = 0
+text = "Look for signs in the scene. They’ll show you how to play."
 text_speed = 20.0
 text_sound = ExtResource("6_iw27f")
 text_volume_db = -16
@@ -2338,6 +2313,7 @@ script = ExtResource("1_05x41")
 [node name="Wood" type="Sprite2D" parent="."]
 position = Vector2(240, 135)
 texture = ExtResource("1_wijl4")
+metadata/_edit_lock_ = true
 
 [node name="MapMenu" parent="." instance=ExtResource("2_e0an3")]
 
@@ -2347,7 +2323,7 @@ texture = ExtResource("1_wijl4")
 unique_name_in_owner = true
 override_dialogue_position = true
 override_position = Vector2(240, 212)
-dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_ir2v7"), SubResource("Resource_nw1h7"), SubResource("Resource_x00dc"), SubResource("Resource_s38r4"), SubResource("Resource_lu2wf"), SubResource("Resource_2ai8a"), SubResource("Resource_to61r"), SubResource("Resource_hac6k"), SubResource("Resource_e1wd7"), SubResource("Resource_0t07s"), SubResource("Resource_xkcq7"), SubResource("Resource_8uufd"), SubResource("Resource_u14w5"), SubResource("Resource_v8ltx"), SubResource("Resource_rkwcw"), SubResource("Resource_0inej")])
+dialogue = Array[ExtResource("4_urblq")]([SubResource("Resource_ir2v7"), SubResource("Resource_x00dc"), SubResource("Resource_2ai8a"), SubResource("Resource_nw1h7"), SubResource("Resource_lu2wf"), SubResource("Resource_to61r"), SubResource("Resource_hac6k"), SubResource("Resource_e1wd7"), SubResource("Resource_0t07s"), SubResource("Resource_xkcq7"), SubResource("Resource_8uufd"), SubResource("Resource_u14w5"), SubResource("Resource_v8ltx"), SubResource("Resource_rkwcw"), SubResource("Resource_0inej")])
 
 [node name="R1" parent="DiRlogue" instance=ExtResource("3_e0an3")]
 unique_name_in_owner = true
